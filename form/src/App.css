@@ -1,0 +1,105 @@
+/* Reset mặc định */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container chính */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Tiêu đề */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Form nhập */
+form input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #f13291;
+  box-shadow: 0 0 3px rgba(179, 46, 133, 0.497);
+}
+
+button {
+  font-size: 14px;
+}
+
+/* Bảng sinh viên */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+}
+
+table th {
+  background: #343a40;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Nút hành động */
+button.btn-warning {
+  background: #ffc107;
+  border: none;
+}
+
+button.btn-warning:hover {
+  background: #e0a800;
+}
+
+button.btn-danger {
+  background: #dc3545;
+  border: none;
+}
+
+button.btn-danger:hover {
+  background: #c82333;
+}
+
+/* Search bar */
+input.form-control {
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+input.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 3px rgba(0, 123, 255, 0.4);
+}
+
+/* Nút thêm/cập nhật */
+.btn.btn-pink {
+  background-color: #e4388e; /* Màu hồng */
+  color: white;
+  border: none;
+}
+
+.btn.btn-pink:hover {
+  background-color: #ff1493; /* Hồng đậm hơn khi hover */
+  color: white;
+}
